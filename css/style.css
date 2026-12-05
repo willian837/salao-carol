@@ -240,6 +240,8 @@ h2 { font-size: clamp(2.3rem, 5vw, 4.2rem); }
 .footer-info .ico { color: var(--bronze); }
 .footer-info a { transition: color .3s; }
 .footer-info a:hover { color: var(--bronze); }
+.footer-map { grid-column: 1 / -1; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.footer-map iframe { display: block; filter: grayscale(.6) contrast(1.05); }
 .copy { grid-column: 1 / -1; padding-top: 2rem; border-top: 1px solid var(--line); font-size: .8rem; letter-spacing: .08em; }
 
 /* ---------- WhatsApp flutuante ---------- */

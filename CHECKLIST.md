@@ -30,7 +30,7 @@ Cada item concluído é marcado com `[x]` e passamos para o próximo.
 
 ### Ser encontrada
 - [ ] 5. Perfil no Google Meu Negócio com o link do site
-- [ ] 6. Informar endereço completo e horário de atendimento na seção Contato e incluir mapa do Google
+- [x] 6. Informar endereço completo e horário de atendimento na seção Contato e incluir mapa do Google
 - [ ] 7. Dados estruturados de LocalBusiness/HairSalon para o Google
 - [ ] 8. Imagem própria de compartilhamento (1200×630) para WhatsApp e Instagram
 
